@@ -23,6 +23,7 @@ wheels/
 *.egg-info/
 .installed.cfg
 *.egg
+*.txt
 
 # Jupyter Notebook
 .ipynb_checkpoints
